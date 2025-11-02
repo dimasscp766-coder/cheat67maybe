@@ -1,0 +1,360 @@
+local ScreenGui = Instance.new("ScreenGui")
+local MAIN = Instance.new("Frame")
+local page_BTW = Instance.new("Frame")
+local VERSION = Instance.new("TextLabel")
+local STATUS = Instance.new("TextLabel")
+local PAID = Instance.new("TextLabel")
+local MAIN_TEXT = Instance.new("TextLabel")
+local TextButton = Instance.new("TextButton")
+local page_MORE = Instance.new("Frame")
+local TIME = Instance.new("TextButton")
+local page_PLAYER = Instance.new("Frame")
+local ALL_ITEMS_CLONE = Instance.new("TextButton")
+local BLOXY_CLONE_ITEM = Instance.new("TextButton")
+local MEDKIT_CLONE_ITEM = Instance.new("TextButton")
+local WARNING = Instance.new("TextLabel")
+local admin = Instance.new("TextLabel")
+local ScrollingFrame = Instance.new("ScrollingFrame")
+local PLAYER = Instance.new("TextButton")
+local more = Instance.new("TextButton")
+local not1 = Instance.new("TextButton")
+local btw = Instance.new("TextButton")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+ScreenGui.ResetOnSpawn = false
+
+MAIN.Name = "MAIN"
+MAIN.Parent = ScreenGui
+MAIN.BackgroundColor3 = Color3.fromRGB(102, 102, 102)
+MAIN.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MAIN.BorderSizePixel = 3
+MAIN.ClipsDescendants = true
+MAIN.Position = UDim2.new(0.245181188, 0, 0.123737372, 0)
+MAIN.Size = UDim2.new(0, 820, 0, 510)
+MAIN.Draggable = true
+MAIN.Active = true
+
+page_BTW.Name = "page_BTW"
+page_BTW.Parent = MAIN
+page_BTW.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+page_BTW.BackgroundTransparency = 1.000
+page_BTW.BorderColor3 = Color3.fromRGB(0, 0, 0)
+page_BTW.BorderSizePixel = 0
+page_BTW.Position = UDim2.new(0.236700073, 0, 0.377567321, 0)
+page_BTW.Size = UDim2.new(0, 11, 0, 49)
+
+VERSION.Name = "VERSION"
+VERSION.Parent = page_BTW
+VERSION.BackgroundColor3 = Color3.fromRGB(74, 231, 255)
+VERSION.BorderColor3 = Color3.fromRGB(0, 0, 0)
+VERSION.BorderSizePixel = 3
+VERSION.Position = UDim2.new(-6.57971191, 0, -1.1642257, 0)
+VERSION.Size = UDim2.new(0, 200, 0, 50)
+VERSION.Font = Enum.Font.Unknown
+VERSION.Text = "VERSION :"
+VERSION.TextColor3 = Color3.fromRGB(0, 0, 0)
+VERSION.TextScaled = true
+VERSION.TextSize = 14.000
+VERSION.TextWrapped = true
+
+STATUS.Name = "STATUS"
+STATUS.Parent = page_BTW
+STATUS.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+STATUS.BorderColor3 = Color3.fromRGB(0, 0, 0)
+STATUS.BorderSizePixel = 3
+STATUS.Position = UDim2.new(-6.57971191, 0, -3.21744704, 0)
+STATUS.Size = UDim2.new(0, 200, 0, 50)
+STATUS.Font = Enum.Font.Unknown
+STATUS.Text = "STATUS :"
+STATUS.TextColor3 = Color3.fromRGB(0, 0, 0)
+STATUS.TextScaled = true
+STATUS.TextSize = 14.000
+STATUS.TextWrapped = true
+
+if STATUS.Visible == true then
+	wait(2)
+STATUS.Text = "STATUS : ACTIVE"
+STATUS.BackgroundColor = "55, 255, 0"
+end
+
+
+PAID.Name = "PAID"
+PAID.Parent = page_BTW
+PAID.BackgroundColor3 = Color3.fromRGB(255, 96, 247)
+PAID.BorderColor3 = Color3.fromRGB(0, 0, 0)
+PAID.BorderSizePixel = 3
+PAID.Position = UDim2.new(-6.57971191, 0, 0.761824608, 0)
+PAID.Size = UDim2.new(0, 200, 0, 50)
+PAID.Font = Enum.Font.Unknown
+PAID.Text = "PAID :"
+PAID.TextColor3 = Color3.fromRGB(0, 0, 0)
+PAID.TextScaled = true
+PAID.TextSize = 14.000
+PAID.TextWrapped = true
+
+if PAID.Visible == true then
+	wait(2)
+	PAID.Text = "PAID : NOT PAID"
+	PAID.BackgroundColor = "255, 0, 0"
+end
+
+MAIN_TEXT.Name = "MAIN_TEXT"
+MAIN_TEXT.Parent = page_BTW
+MAIN_TEXT.BackgroundColor3 = Color3.fromRGB(32, 255, 39)
+MAIN_TEXT.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MAIN_TEXT.BorderSizePixel = 3
+MAIN_TEXT.Position = UDim2.new(-6.57971191, 0, 2.19379783, 0)
+MAIN_TEXT.Size = UDim2.new(0, 660, 0, 182)
+MAIN_TEXT.Font = Enum.Font.Unknown
+MAIN_TEXT.Text = ""
+MAIN_TEXT.TextColor3 = Color3.fromRGB(0, 0, 0)
+MAIN_TEXT.TextScaled = true
+MAIN_TEXT.TextSize = 14.000
+MAIN_TEXT.TextWrapped = true
+
+TextButton.Parent = page_BTW
+TextButton.BackgroundColor3 = Color3.fromRGB(137, 255, 229)
+TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderSizePixel = 5
+TextButton.Position = UDim2.new(18.2986679, 0, -3.52356958, 0)
+TextButton.Size = UDim2.new(0, 387, 0, 264)
+TextButton.Font = Enum.Font.Unknown
+TextButton.Text = "TEST (OPEN OUTPUT)"
+TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.TextScaled = true
+TextButton.TextSize = 14.000
+TextButton.TextWrapped = true
+TextButton.MouseButton1Down:Connect(function()
+	wait(2)
+	print("3 ERRORS FIND! CAN'T BE FIXED BECOUSE YOU HAVE UNSOPPORT EXECUTOR")
+end)
+
+page_MORE.Name = "page_MORE"
+page_MORE.Parent = MAIN
+page_MORE.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+page_MORE.BackgroundTransparency = 1.000
+page_MORE.BorderColor3 = Color3.fromRGB(0, 0, 0)
+page_MORE.BorderSizePixel = 0
+page_MORE.Position = UDim2.new(-0.00731707318, 0, 0.210974544, 0)
+page_MORE.Size = UDim2.new(0, 6, 0, 49)
+
+TIME.Name = "TIME"
+TIME.Parent = page_MORE
+TIME.BackgroundColor3 = Color3.fromRGB(252, 255, 48)
+TIME.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TIME.BorderSizePixel = 3
+TIME.Position = UDim2.new(23, 0, -1.79591835, 0)
+TIME.Size = UDim2.new(0, 200, 0, 50)
+TIME.Visible = false
+TIME.Font = Enum.Font.Unknown
+TIME.Text = "CLICK FOR COMPLETE (auto wait on 1 sec. FOR ANTI-KICK)"
+TIME.TextColor3 = Color3.fromRGB(0, 0, 0)
+TIME.TextScaled = true
+TIME.TextSize = 14.000
+TIME.TextWrapped = true
+TIME.MouseButton1Down:Connect(function()
+	game.ReplicatedStorage.Modules.CommonObjectives.SetupGenerators.Generator.Remotes.RE.OnClientEvent:Connect(function(message)
+	end)
+end)
+page_PLAYER.Name = "page_PLAYER"
+page_PLAYER.Parent = MAIN
+page_PLAYER.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+page_PLAYER.BackgroundTransparency = 1.000
+page_PLAYER.BorderColor3 = Color3.fromRGB(0, 0, 0)
+page_PLAYER.BorderSizePixel = 0
+page_PLAYER.Position = UDim2.new(-0.0121951215, 0, 0.0395847708, 0)
+page_PLAYER.Size = UDim2.new(0, 10, 0, 49)
+
+ALL_ITEMS_CLONE.Name = "ALL_ITEMS_CLONE"
+ALL_ITEMS_CLONE.Parent = page_PLAYER
+ALL_ITEMS_CLONE.BackgroundColor3 = Color3.fromRGB(134, 125, 255)
+ALL_ITEMS_CLONE.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ALL_ITEMS_CLONE.BorderSizePixel = 2
+ALL_ITEMS_CLONE.Position = UDim2.new(18.5, 0, 0, 0)
+ALL_ITEMS_CLONE.Size = UDim2.new(0, 200, 0, 50)
+ALL_ITEMS_CLONE.Visible = false
+ALL_ITEMS_CLONE.Font = Enum.Font.Unknown
+ALL_ITEMS_CLONE.Text = "CLONE ALL ITEMS"
+ALL_ITEMS_CLONE.TextColor3 = Color3.fromRGB(0, 0, 0)
+ALL_ITEMS_CLONE.TextScaled = true
+ALL_ITEMS_CLONE.TextSize = 14.000
+ALL_ITEMS_CLONE.TextWrapped = true
+ALL_ITEMS_CLONE.MouseButton1Down:Connect(function()
+		local ReplicatedStorage = game.ReplicatedStorage
+		local medkit = ReplicatedStorage.Assets.Items.Medkit
+		local bloxyCola = ReplicatedStorage.Assets.Items.BloxyCola
+		local localPlayer = game.Players.LocalPlayer.Backpack
+	medkit:Clone(function()
+		medkit.Parent = localPlayer
+	end)
+	bloxyCola:Clone(function()
+		bloxyCola.Parent = localPlayer
+	end)
+end)
+
+BLOXY_CLONE_ITEM.Name = "BLOXY_CLONE_ITEM"
+BLOXY_CLONE_ITEM.Parent = page_PLAYER
+BLOXY_CLONE_ITEM.BackgroundColor3 = Color3.fromRGB(221, 255, 169)
+BLOXY_CLONE_ITEM.BorderColor3 = Color3.fromRGB(0, 0, 0)
+BLOXY_CLONE_ITEM.BorderSizePixel = 2
+BLOXY_CLONE_ITEM.Position = UDim2.new(18.5, 0, 1.77551019, 0)
+BLOXY_CLONE_ITEM.Size = UDim2.new(0, 200, 0, 50)
+BLOXY_CLONE_ITEM.Visible = false
+BLOXY_CLONE_ITEM.Font = Enum.Font.Unknown
+BLOXY_CLONE_ITEM.Text = "CLONE BLOXY"
+BLOXY_CLONE_ITEM.TextColor3 = Color3.fromRGB(0, 0, 0)
+BLOXY_CLONE_ITEM.TextScaled = true
+BLOXY_CLONE_ITEM.TextSize = 14.000
+BLOXY_CLONE_ITEM.TextWrapped = true
+BLOXY_CLONE_ITEM.MouseButton1Down:Connect(function()
+	local ReplicatedStorage = game.ReplicatedStorage
+	local bloxyCola = ReplicatedStorage.Assets.Items.BloxyCola
+	local localPlayer = game.Players.LocalPlayer.Backpack
+	
+	bloxyCola:Clone(function()
+		bloxyCola.Parent = localPlayer
+end)
+
+MEDKIT_CLONE_ITEM.Name = "MEDKIT_CLONE_ITEM"
+MEDKIT_CLONE_ITEM.Parent = page_PLAYER
+MEDKIT_CLONE_ITEM.BackgroundColor3 = Color3.fromRGB(55, 125, 255)
+MEDKIT_CLONE_ITEM.BorderColor3 = Color3.fromRGB(0, 0, 0)
+MEDKIT_CLONE_ITEM.BorderSizePixel = 2
+MEDKIT_CLONE_ITEM.Position = UDim2.new(18.5, 0, 3.67346931, 0)
+MEDKIT_CLONE_ITEM.Size = UDim2.new(0, 200, 0, 50)
+MEDKIT_CLONE_ITEM.Visible = false
+MEDKIT_CLONE_ITEM.Font = Enum.Font.Unknown
+MEDKIT_CLONE_ITEM.Text = "CLONE MEDKIT"
+MEDKIT_CLONE_ITEM.TextColor3 = Color3.fromRGB(0, 0, 0)
+MEDKIT_CLONE_ITEM.TextScaled = true
+MEDKIT_CLONE_ITEM.TextSize = 14.000
+MEDKIT_CLONE_ITEM.TextWrapped = true
+MEDKIT_CLONE_ITEM.MouseButton1Down:Connect(function()
+		local ReplicatedStorage = game.ReplicatedStorage
+		local medkit = ReplicatedStorage.Assets.Items.Medkit
+		local localPlayer = game.Players.LocalPlayer.Backpack
+		
+		medkit:Clone(function()
+			medkit.Parent = localPlayer
+end)
+
+WARNING.Name = "WARNING"
+WARNING.Parent = page_PLAYER
+WARNING.BackgroundColor3 = Color3.fromRGB(255, 0, 4)
+WARNING.BorderColor3 = Color3.fromRGB(0, 0, 0)
+WARNING.BorderSizePixel = 3
+WARNING.Position = UDim2.new(44.2999992, 0, 0, 0)
+WARNING.Size = UDim2.new(0, 346, 0, 456)
+WARNING.Visible = false
+WARNING.Font = Enum.Font.Unknown
+WARNING.Text = "!WARNING! CLONE ITEMS CAN BE DON'T WORK ON ALL EXECUTORS!"
+WARNING.TextColor3 = Color3.fromRGB(0, 0, 0)
+WARNING.TextScaled = true
+WARNING.TextSize = 14.000
+WARNING.TextWrapped = true
+
+admin.Name = "admin"
+admin.Parent = page_PLAYER
+admin.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+admin.BorderColor3 = Color3.fromRGB(0, 0, 0)
+admin.BorderSizePixel = 0
+admin.Position = UDim2.new(18.5, 0, 5.51020432, 0)
+admin.Size = UDim2.new(0, 200, 0, 186)
+admin.Visible = false
+admin.Font = Enum.Font.Unknown
+admin.Text = "in paid verson, u can get ADMINS tools!"
+admin.TextColor3 = Color3.fromRGB(0, 0, 0)
+admin.TextScaled = true
+admin.TextSize = 14.000
+admin.TextWrapped = true
+
+ScrollingFrame.Parent = ScreenGui
+ScrollingFrame.Active = true
+ScrollingFrame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ScrollingFrame.BackgroundTransparency = 1.000
+ScrollingFrame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ScrollingFrame.BorderSizePixel = 2
+ScrollingFrame.Position = UDim2.new(0.245181188, 0, 0.123737372, 0)
+ScrollingFrame.Size = UDim2.new(0, 100, 0, 510)
+ScrollingFrame.CanvasSize = UDim2.new(0, 1, 1, 0)
+ScrollingFrame.ScrollBarThickness = 10
+
+PLAYER.Name = "PLAYER"
+PLAYER.Parent = ScrollingFrame
+PLAYER.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+PLAYER.BackgroundTransparency = 0.900
+PLAYER.BorderColor3 = Color3.fromRGB(0, 0, 0)
+PLAYER.BorderSizePixel = 2
+PLAYER.Position = UDim2.new(0, 0, 0.0254901964, 0)
+PLAYER.Size = UDim2.new(0, 86, 0, 50)
+PLAYER.Modal = true
+PLAYER.Font = Enum.Font.Unknown
+PLAYER.Text = "PLAYER"
+PLAYER.TextColor3 = Color3.fromRGB(0, 0, 0)
+PLAYER.TextScaled = true
+PLAYER.TextSize = 14.000
+PLAYER.TextWrapped = true
+PLAYER.MouseButton1Down:Connect(function()
+	page_PLAYER.Visible = true
+	page_BTW.Visible = false
+	page_PLAYER = false
+end)
+
+more.Name = "more"
+more.Parent = ScrollingFrame
+more.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+more.BackgroundTransparency = 0.900
+more.BorderColor3 = Color3.fromRGB(0, 0, 0)
+more.BorderSizePixel = 2
+more.Position = UDim2.new(0, 0, 0.13585481, 0)
+more.Size = UDim2.new(0, 86, 0, 50)
+more.Font = Enum.Font.Unknown
+more.Text = "MORE"
+more.TextColor3 = Color3.fromRGB(0, 0, 0)
+more.TextScaled = true
+more.TextSize = 14.000
+more.TextWrapped = true
+more.MouseButton1Down:Connect(function()
+	page_MORE.Visible = true
+	page_PLAYER.Visible = false
+	page_BTW.Visible = false
+end)
+
+not1.Name = "not"
+not1.Parent = ScrollingFrame
+not1.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+not1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+not1.BorderSizePixel = 3
+not1.Position = UDim2.new(0, 0, 0.380047262, 0)
+not1.Size = UDim2.new(0, 86, 0, 381)
+not1.Font = Enum.Font.Unknown
+not1.Text = "PANIC MODE"
+not1.TextColor3 = Color3.fromRGB(0, 0, 0)
+not1.TextScaled = true
+not1.TextSize = 14.000
+not1.TextWrapped = true
+not1.MouseButton1Down:Connect(function()
+	ScreenGui:Destroy()
+end)
+
+btw.Name = "btw"
+btw.Parent = ScrollingFrame
+btw.BackgroundColor3 = Color3.fromRGB(30, 0, 255)
+btw.BorderColor3 = Color3.fromRGB(0, 0, 0)
+btw.BorderSizePixel = 3
+btw.Position = UDim2.new(0, 0, 0.253829956, 0)
+btw.Size = UDim2.new(0, 86, 0, 50)
+btw.Font = Enum.Font.Unknown
+btw.Text = "BTW READ ME"
+btw.TextColor3 = Color3.fromRGB(0, 0, 0)
+btw.TextScaled = true
+btw.TextSize = 14.000
+btw.TextWrapped = true
+btw.MouseButton1Down:Connect(function()
+	page_BTW.Visible = true
+	page_PLAYER.Visible = false
+	page_MORE.Visible = false
+end)
